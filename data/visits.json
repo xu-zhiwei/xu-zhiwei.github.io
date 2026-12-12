@@ -1,0 +1,16 @@
+[
+  {
+    "logo": "img/logo/ucb.png",
+    "name": "University of California, Berkeley",
+    "dates": "Jun 2018 – Aug 2018",
+    "description": "Summer Camp Participant for Global Leadership &amp; Innovation training at the <a href=\"https://cil.berkeley.edu/\">Robertson Center</a>.",
+    "location": "Berkeley, United States"
+  },
+  {
+    "logo": "img/logo/uog.png",
+    "name": "Summer Study in Göttingen",
+    "dates": "Jul 2016 – Sep 2016",
+    "description": "Attended classes at a local school and studied with the University of Göttingen’s <a href=\"http://www.net.informatik.uni-goettingen.de/\">Computer Networks Group</a> under the guidance of <a href=\"https://user.informatik.uni-goettingen.de/~fu/\">Prof. Xiaoming Fu</a>.",
+    "location": "Göttingen, Germany"
+  }
+]

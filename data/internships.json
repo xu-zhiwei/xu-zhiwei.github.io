@@ -1,0 +1,30 @@
+[
+  {
+    "logo": "img/logo/smartnews.png",
+    "name": "SmartNews Inc.",
+    "dates": "Jun 2021 – Aug 2021",
+    "description": "Advertising Recommendation Intern.",
+    "location": "Shanghai, China"
+  },
+  {
+    "logo": "img/logo/bytedance.png",
+    "name": "ByteDance Inc.",
+    "dates": "Oct 2020 – Jun 2021",
+    "description": "Data Engineer Intern at <a href=\"https://ailab.bytedance.com/\">AI Lab</a>, mainly responsible for several important data product lines for Speech &amp; Audio Team.",
+    "location": "Shanghai, China"
+  },
+  {
+    "logo": "img/logo/shu.png",
+    "name": "Shanghai University",
+    "dates": "Sep 2019 – Aug 2021",
+    "description": "Research Intern at the <a href=\"https://scdm-shu.github.io\">Lab of Services Computing and Data Mining (SCDM Lab)</a>, supervised by <a href=\"https://scdm-shu.github.io/%E8%B4%9F%E8%B4%A3%E4%BA%BA\">Prof. Guobing Zou</a>.",
+    "location": "Shanghai, China"
+  },
+  {
+    "logo": "img/logo/fdu.png",
+    "name": "Fudan University",
+    "dates": "Apr 2019 – Jul 2021",
+    "description": "Research Intern at the <a href=\"http://fudan-msn.weebly.com/\">Mobile Systems and Networking (MSN)</a> group, supervised by <a href=\"https://chenyang03.wordpress.com/\">Prof. Yang Chen</a>. Joined the <a href=\"https://fudan-datanet.mysxl.cn\">DataNET Group</a> in April 2019.",
+    "location": "Shanghai, China"
+  }
+]

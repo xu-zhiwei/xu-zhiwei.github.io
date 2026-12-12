@@ -1,0 +1,173 @@
+[
+  {
+    "title": "TrustJev: Separating Policy Authority from Untrusted Evidence in LLM-Based Decisions",
+    "venue": "ICSE-SEIP",
+    "year": 2027,
+    "publication": "International Conference on Software Engineering, Software Engineering in Practice",
+    "authors": [
+      "Zhiwei Xu",
+      "Xuyang Liu",
+      "Xiaolin Peng",
+      "Weixian Deng",
+      "Jiabao Gao",
+      "Zirui Li",
+      "Tian Qiu",
+      "Boya Zhou",
+      "Wei Jiao",
+      "Hai Wan",
+      "Xibin Zhao"
+    ],
+    "accepted": true,
+    "news": 0,
+    "preprint": "https://arxiv.org/abs/2610.34826",
+    "code": "https://github.com/xu-zhiwei/trustjev"
+  },
+  {
+    "title": "Tumbler: Long-term Practical Provenance-based Intrusion Detection System via Hybrid Ensemble Learning",
+    "venue": "TDSC",
+    "year": 2026,
+    "publication": "IEEE Transactions on Dependable and Secure Computing",
+    "authors": [
+      "Zhiwei Xu",
+      "Xiaolin Peng",
+      "Xuyang Liu",
+      "Shiheng Wang",
+      "Tian Qiu",
+      "Hai Wan",
+      "Xibin Zhao"
+    ],
+    "journal": true,
+    "news": 3,
+    "doi": "10.1109/TDSC.2026.3735452"
+  },
+  {
+    "title": "ProvPlug: LLM-Driven Plugins for Bridging Provenance Graph Host Intrusion Detection Systems and Graph Neural Networks",
+    "venue": "TDSC",
+    "year": 2026,
+    "publication": "IEEE Transactions on Dependable and Secure Computing",
+    "authors": [
+      "Zhiwei Xu",
+      "Yujuan Wu",
+      "Tian Qiu",
+      "Xiaolin Peng",
+      "Jiabao Gao",
+      "Shiheng Wang",
+      "Xuyang Liu",
+      "Hai Wan",
+      "Xibin Zhao"
+    ],
+    "journal": true,
+    "news": 4,
+    "doi": "10.1109/TDSC.2026.3730065",
+    "code": "https://github.com/xu-zhiwei/ProvPlug"
+  },
+  {
+    "title": "Cerberus: Robust Endpoint Threat Detection in Practice",
+    "venue": "FSE",
+    "year": 2026,
+    "publication": "ACM International Conference on the Foundations of Software Engineering",
+    "authors": [
+      "Zhiwei Xu",
+      "Tian Qiu",
+      "Haohao Gao",
+      "Wei Jiao",
+      "Qichen Ma",
+      "Jingli Wang",
+      "Jiaxiang Zhao",
+      "Jiabao Gao",
+      "Hai Wan",
+      "Xibin Zhao"
+    ],
+    "news": 5,
+    "doi": "10.1145/3803437.3805249"
+  },
+  {
+    "title": "DSFM: Enhancing Functional Code Clone Detection with Deep Subtree Interactions",
+    "venue": "ICSE",
+    "year": 2024,
+    "publication": "International Conference on Software Engineering",
+    "authors": [
+      "Zhiwei Xu",
+      "Shaohua Qiang",
+      "Dinghong Song",
+      "Min Zhou",
+      "Hai Wan",
+      "Xibin Zhao",
+      "Ping Luo",
+      "Hongyu Zhang"
+    ],
+    "doi": "10.1145/3597503.3639215",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3597503.3639215",
+    "code": "https://github.com/xu-zhiwei/DSFM"
+  },
+  {
+    "title": "xASTNN: Improved Code Representations for Industrial Practice",
+    "venue": "ESEC/FSE",
+    "year": 2023,
+    "publication": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+    "authors": [
+      "Zhiwei Xu",
+      "Min Zhou",
+      "Xibin Zhao",
+      "Yang Chen",
+      "Xi Cheng",
+      "Hongyu Zhang"
+    ],
+    "doi": "10.1145/3611643.3613869",
+    "pdf": "https://arxiv.org/pdf/2303.07104.pdf"
+  },
+  {
+    "title": "ExtendAttack: Attacking Servers of LRMs via Extending Reasoning",
+    "venue": "AAAI",
+    "year": 2026,
+    "publication": "AAAI Conference on Artificial Intelligence",
+    "authors": [
+      "Zhenhao Zhu",
+      "Yue Liu",
+      "Zhiwei Xu",
+      "Yingwei Ma",
+      "Hongcheng Gao",
+      "Nuo Chen",
+      "Yanpei Guo",
+      "Wenjie Qu",
+      "Huiying Xu",
+      "Zifeng Kang",
+      "Xinzhong Zhu",
+      "Jiaheng Zhang"
+    ],
+    "cofirst": true,
+    "doi": "10.1609/aaai.v40i41.40833"
+  },
+  {
+    "title": "Trident: Detecting SQL Injection Attacks via Abstract Syntax Tree-based Neural Network",
+    "venue": "ASE",
+    "year": 2024,
+    "publication": "International Conference on Automated Software Engineering",
+    "authors": [
+      "Yuanlin Li",
+      "Zhiwei Xu",
+      "Min Zhou",
+      "Hai Wan",
+      "Xibin Zhao"
+    ],
+    "cofirst": true,
+    "doi": "10.1145/3691620.3695289",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3691620.3695289"
+  },
+  {
+    "title": "SemAnchor: Enhancing Extraction Accuracy of Multi-bit LLM Text Watermarking via Semantic-Guided Segment Assignment",
+    "venue": "IEEE S&P Poster",
+    "year": 2026,
+    "publication": "IEEE Symposium on Security and Privacy (Poster Track)",
+    "authors": [
+      "Zhiwei Xu",
+      "Xiaolin Peng",
+      "Jiabao Gao",
+      "Dinghong Song",
+      "Tian Qiu",
+      "Hai Wan",
+      "Xibin Zhao"
+    ],
+    "poster": "https://sp2026.ieee-security.org/downloads/posters/sp2026posters-final18.pdf"
+  }
+]
