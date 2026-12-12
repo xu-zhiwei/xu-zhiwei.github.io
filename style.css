@@ -55,7 +55,17 @@ nav {
 nav a { color: #19202e; padding: 8px 3px 12px; border-bottom: 3px solid transparent; margin-bottom: -1px; }
 nav a:hover, nav a[aria-current] { color: var(--blue); border-color: currentColor; text-decoration: none; }
 section { margin-top: 36px; }
-#about { margin-top: 32px; font-size: 1rem; }
+#about { margin-top: 32px; }
+#about p {
+  text-align: justify;
+  text-align-last: start;
+  text-wrap: pretty;
+}
+@media (max-width: 600px) {
+  #about p:lang(en) { hyphens: auto; hyphenate-limit-chars: 8 4 3; }
+}
+#about p:lang(zh) { line-height: 1.8; text-justify: inter-character; }
+#about .keep { white-space: nowrap; }
 h2 { margin-bottom: 14px; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 8px; }
 header h2 { margin: 0; }
@@ -137,7 +147,6 @@ li span:last-child { grid-column: -2; grid-row: 1; white-space: nowrap; }
   nav { justify-content: space-between; gap: 0; font-size: clamp(12px, 3.45vw, 16px); }
   nav a { padding: 12px 0; }
   section, #about { margin-top: 28px; }
-  #about { font-size: 1rem; }
   .organization { display: grid; gap: 0; }
 }
 @media (max-width: 600px) {
@@ -191,4 +200,33 @@ textarea { width: 100%; margin: 12px 0; padding: 10px; line-height: 1.5; border:
   nav { font-size: clamp(12px, 3.25vw, 16px); }
   section { margin-top: 28px; }
   .resources { font-size: 1rem; }
+}
+
+.language {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--blue);
+  font-size: 14px;
+  white-space: nowrap;
+}
+.language svg { width: 18px; height: 18px; }
+nav .language { border-color: transparent; padding-top: 6px; padding-bottom: 10px; }
+.profile .language { display: none; }
+:lang(zh) h1, :lang(zh) h2 { letter-spacing: 0; }
+
+@media (max-width: 840px) {
+  nav .language { display: none; }
+  .profile { position: relative; }
+  .profile .language {
+    display: inline-flex;
+    position: absolute;
+    top: -10px;
+    right: 0;
+    min-height: 40px;
+  }
+  .profile h1 { padding-right: 50px; }
+}
+@media (max-width: 480px) {
+  .profile h1 span { display: block; margin-top: 2px; }
 }

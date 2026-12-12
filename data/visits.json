@@ -4,13 +4,23 @@
     "name": "University of California, Berkeley",
     "dates": "Jun 2018 – Aug 2018",
     "description": "Summer Camp Participant for Global Leadership &amp; Innovation training at the <a href=\"https://cil.berkeley.edu/\">Robertson Center</a>.",
-    "location": "Berkeley, United States"
+    "location": "Berkeley, United States",
+    "zh": {
+      "name": "加州大学伯克利分校",
+      "description": "参加 <a href=\"https://cil.berkeley.edu/\">Robertson 中心</a>举办的全球领导力与创新暑期项目。",
+      "location": "美国伯克利"
+    }
   },
   {
     "logo": "img/logo/uog.png",
     "name": "Summer Study in Göttingen",
     "dates": "Jul 2016 – Sep 2016",
     "description": "Attended classes at a local school and studied with the University of Göttingen’s <a href=\"http://www.net.informatik.uni-goettingen.de/\">Computer Networks Group</a> under the guidance of <a href=\"https://user.informatik.uni-goettingen.de/~fu/\">Prof. Xiaoming Fu</a>.",
-    "location": "Göttingen, Germany"
+    "location": "Göttingen, Germany",
+    "zh": {
+      "name": "哥廷根暑期研学",
+      "description": "在当地学校学习，并在哥廷根大学<a href=\"http://www.net.informatik.uni-goettingen.de/\">计算机网络研究组</a>跟随<a href=\"https://user.informatik.uni-goettingen.de/~fu/\">傅晓明教授</a>学习。",
+      "location": "德国哥廷根"
+    }
   }
 ]

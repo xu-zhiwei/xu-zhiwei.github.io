@@ -4,20 +4,35 @@
     "name": "Tsinghua University",
     "dates": "Sep 2024 – Jul 2028 (expected)",
     "description": "Ph.D. in Software Engineering",
-    "location": "Beijing, China"
+    "location": "Beijing, China",
+    "zh": {
+      "name": "清华大学",
+      "description": "软件工程博士研究生",
+      "location": "北京"
+    }
   },
   {
     "logo": "img/logo/tsinghua.png",
     "name": "Tsinghua University",
     "dates": "Sep 2021 – Jul 2024",
     "description": "M.Eng. in Software Engineering · GPA: 4.00/4.00, ranking: 1/114<br>Advisor: <a href=\"https://www.thss.tsinghua.edu.cn/faculty/zhoumin.htm\">Prof. Min Zhou</a>",
-    "location": "Beijing, China"
+    "location": "Beijing, China",
+    "zh": {
+      "name": "清华大学",
+      "description": "软件工程硕士 · GPA 4.00/4.00，排名 1/114<br>导师：<a href=\"https://www.thss.tsinghua.edu.cn/faculty/zhoumin.htm\">周旻老师</a>",
+      "location": "北京"
+    }
   },
   {
     "logo": "img/logo/shu.png",
     "name": "Shanghai University",
     "dates": "Sep 2017 – Jul 2021",
     "description": "B.S. in Computer Science · GPA: 3.85/4.00, ranking: 2/171<br>School of Computer Engineering and Science",
-    "location": "Shanghai, China"
+    "location": "Shanghai, China",
+    "zh": {
+      "name": "上海大学",
+      "description": "计算机工程与科学学院，计算机科学学士 · GPA 3.85/4.00，排名 2/171",
+      "location": "上海"
+    }
   }
 ]

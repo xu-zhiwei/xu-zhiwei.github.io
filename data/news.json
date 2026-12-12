@@ -3,13 +3,21 @@
     "label": "DiagChain",
     "text": "accepted at AAAI 2027",
     "url": "https://arxiv.org/abs/2608.03591",
-    "order": 1
+    "order": 1,
+    "zh": {
+      "text": "被 AAAI 2027 录用"
+    }
   },
   {
     "prefix": "I received Tsinghua’s 2026 ",
     "label": "Outstanding Student Leader Award",
     "text": ".",
     "kind": "award",
-    "order": 2
+    "order": 2,
+    "zh": {
+      "prefix": "获评 2026 年",
+      "label": "清华大学优秀学生干部",
+      "text": ""
+    }
   }
 ]

@@ -4,27 +4,47 @@
     "name": "SmartNews Inc.",
     "dates": "Jun 2021 – Aug 2021",
     "description": "Advertising Recommendation Intern.",
-    "location": "Shanghai, China"
+    "location": "Shanghai, China",
+    "zh": {
+      "name": "SmartNews",
+      "description": "广告推荐实习生",
+      "location": "上海"
+    }
   },
   {
     "logo": "img/logo/bytedance.png",
     "name": "ByteDance Inc.",
     "dates": "Oct 2020 – Jun 2021",
     "description": "Data Engineer Intern at <a href=\"https://ailab.bytedance.com/\">AI Lab</a>, mainly responsible for several important data product lines for Speech &amp; Audio Team.",
-    "location": "Shanghai, China"
+    "location": "Shanghai, China",
+    "zh": {
+      "name": "字节跳动",
+      "description": "<a href=\"https://ailab.bytedance.com/\">AI Lab</a> 数据工程实习生，负责语音与音频团队的多条数据产品线。",
+      "location": "上海"
+    }
   },
   {
     "logo": "img/logo/shu.png",
     "name": "Shanghai University",
     "dates": "Sep 2019 – Aug 2021",
     "description": "Research Intern at the <a href=\"https://scdm-shu.github.io\">Lab of Services Computing and Data Mining (SCDM Lab)</a>, supervised by <a href=\"https://scdm-shu.github.io/%E8%B4%9F%E8%B4%A3%E4%BA%BA\">Prof. Guobing Zou</a>.",
-    "location": "Shanghai, China"
+    "location": "Shanghai, China",
+    "zh": {
+      "name": "上海大学",
+      "description": "<a href=\"https://scdm-shu.github.io\">服务计算与数据挖掘实验室（SCDM）</a>研究实习生，导师为<a href=\"https://scdm-shu.github.io/%E8%B4%9F%E8%B4%A3%E4%BA%BA\">邹国兵教授</a>。",
+      "location": "上海"
+    }
   },
   {
     "logo": "img/logo/fdu.png",
     "name": "Fudan University",
     "dates": "Apr 2019 – Jul 2021",
     "description": "Research Intern at the <a href=\"http://fudan-msn.weebly.com/\">Mobile Systems and Networking (MSN)</a> group, supervised by <a href=\"https://chenyang03.wordpress.com/\">Prof. Yang Chen</a>. Joined the <a href=\"https://fudan-datanet.mysxl.cn\">DataNET Group</a> in April 2019.",
-    "location": "Shanghai, China"
+    "location": "Shanghai, China",
+    "zh": {
+      "name": "复旦大学",
+      "description": "<a href=\"http://fudan-msn.weebly.com/\">移动系统与网络（MSN）研究组</a>研究实习生，导师为<a href=\"https://chenyang03.wordpress.com/\">陈阳教授</a>。2019 年 4 月加入<a href=\"https://fudan-datanet.mysxl.cn\">大数据与网络（DataNET）研究组</a>。",
+      "location": "上海"
+    }
   }
 ]

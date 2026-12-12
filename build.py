@@ -1,6 +1,7 @@
 """Refresh the marked sections of index.html using only the Python standard library."""
 from html import escape as esc
 import json
+import re
 from pathlib import Path
 from textwrap import indent
 
@@ -11,14 +12,16 @@ def read(name):
     return json.loads((ROOT / 'data' / f'{name}.json').read_text(encoding='utf8'))
 
 
-def fold(rows, limit):
+def fold(rows, limit, zh):
     visible = '\n'.join(rows[:limit])
     if len(rows) <= limit:
         return visible
+    more = f"再显示 {len(rows)-limit} 篇" if zh else f"Show {len(rows)-limit} more"
+    less = "收起" if zh else "Show fewer"
     rest = indent('\n'.join(rows[limit:]), '  ')
     return f'''{visible}
 <details>
-  <summary><span>Show {len(rows)-limit} more</span><span>Show fewer</span></summary>
+  <summary><span>{more}</span><span>{less}</span></summary>
 {rest}
 </details>'''
 
@@ -44,30 +47,35 @@ def bibtex(p):
     return f'@{kind}{{{key},\n{body}\n}}'
 
 
-def article(p):
+def article(p, zh):
+    labels = {'Paper': '论文', 'Preprint': '预印本', 'Poster': '海报',
+              'Code': '代码', 'Project': '项目'} if zh else {}
     names = []
     for author in p['authors'][:3]:
         if author == 'Zhiwei Xu':
-            suffix = ' (co-first author)' if p.get('cofirst') else ''
+            suffix = ('（共同一作）' if zh else ' (co-first author)') if p.get('cofirst') else ''
             names.append(f'<strong>{author}{suffix}</strong>')
         else:
             names.append(esc(author))
     if len(p['authors']) > 3:
         names.append('et al.')
-    status = ' · Accepted' if p.get('accepted') else ''
+    status = (' · 已录用' if zh else ' · Accepted') if p.get('accepted') else ''
     resources = []
     if p.get('doi'):
-        resources.append(link('https://doi.org/' + p['doi'], 'Paper'))
+        resources.append(link('https://doi.org/' + p['doi'], labels.get('Paper', 'Paper')))
     for field, label in [('preprint','Preprint'), ('pdf','PDF'), ('poster','Poster'),
                          ('code','Code'), ('project','Project')]:
         if p.get(field):
-            resources.append(link(p[field], label))
+            resources.append(link(p[field], labels.get(label, label)))
+    authors = ', '.join(names)
+    if zh:
+        authors = '、'.join(names[:3]) + (' 等' if len(names) > 3 else '')
     return f'''<article>
   <span class="venue">{esc(p['venue'])}</span>
   <time>{p['year']}</time>
   <div>
     <h3>{esc(p['title'])}</h3>
-    <p>{', '.join(names)}{status}</p>
+    <p>{authors}{status}</p>
     <div class="resources">
       {' '.join(resources)}
       <button hidden type="button" class="bib" data-bib="{esc(bibtex(p)).replace(chr(10), '&#10;')}">BibTeX</button>
@@ -76,7 +84,7 @@ def article(p):
 </article>'''
 
 
-def news(papers):
+def news(papers, zh):
     items = read('news')
     for p in papers:
         if 'news' not in p:
@@ -88,6 +96,8 @@ def news(papers):
         else:
             action = 'published in'
         text = f"{action} {venue} {p['year']}"
+        if zh:
+            text = f"被 {venue} {p['year']} 录用" if p.get('accepted') else f"发表于 {venue}（{p['year']}）"
         url = p.get('preprint') or p.get('poster') or p.get('pdf')
         if p.get('doi'):
             url = 'https://doi.org/' + p['doi']
@@ -95,6 +105,8 @@ def news(papers):
                           text=text, url=url))
     rows = []
     for item in sorted(items, key=lambda item: item['order']):
+        if zh:
+            item = {**item, **item.get('zh', {})}
         label = link(item['url'], item['label']) if item.get('url') else esc(item['label'])
         award = item.get('kind') == 'award'
         icon = 'award' if award else 'paper'
@@ -105,7 +117,17 @@ def news(papers):
     return '\n'.join(rows[:4])
 
 
-def entries(name):
+def localized_entry(row):
+    months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+    dates = re.sub(r'([A-Z][a-z]{2}) (\d{4})',
+                   lambda m: f'{m[2]} 年 {months.index(m[1])+1} 月', row['dates'])
+    return {**row, **row.get('zh', {}), 'dates': dates.replace(' (expected)', '（预计）')}
+
+
+def entries(name, zh):
+    rows = read(name)
+    if zh:
+        rows = map(localized_entry, rows)
     return '\n'.join(f'''<div class="entry">
   <img src="{esc(row['logo'])}" alt="" loading="lazy">
   <div>
@@ -113,33 +135,37 @@ def entries(name):
     <p>{row['description']}</p>
     <small>{esc(row['location'])}</small>
   </div>
-</div>''' for row in read(name))
+</div>''' for row in rows)
 
 
-def award_row(index, name, year, distinction=None):
+def award_row(index, name, year, distinction=None, *, zh):
     badge = ''
     if distinction:
         badge = f"""<div class="honor-tip">
-      <button type="button" class="honor" aria-describedby="honor-{index}">Highest Honor</button>
+      <button type="button" class="honor" aria-describedby="honor-{index}">{'最高荣誉' if zh else 'Highest Honor'}</button>
       <strong role="tooltip" id="honor-{index}">{esc(distinction)}</strong>
     </div>"""
     return f'<li><span>{esc(name)}</span>{badge}<span>{esc(year)}</span></li>'
 
 
-def build():
+def build(zh=False):
+    translations = read('zh') if zh else {}
+    def translate(text):
+        return translations.get(text, text)
+
     papers = read('publications')
-    awards = [award_row(i, *row) for i, row in enumerate(read('awards'))]
+    awards = [award_row(i, *map(translate, row), zh=zh) for i, row in enumerate(read('awards'))]
     sections = {
-        'news': news(papers),
-        'publications': fold(list(map(article, papers)), 4),
-        'education': entries('education'),
-        'internships': entries('internships'),
-        'visits': entries('visits'),
-        'services': '\n'.join(f'<p><strong>{esc(role)}</strong> · {esc(text)}</p>'
+        'news': news(papers, zh),
+        'publications': fold([article(p, zh) for p in papers], 4, zh),
+        'education': entries('education', zh),
+        'internships': entries('internships', zh),
+        'visits': entries('visits', zh),
+        'services': '\n'.join(f'<p><strong>{esc(translate(role))}</strong> · {esc(text)}</p>'
                               for role, text in read('services')),
         'awards': '<ul>\n' + indent('\n'.join(awards), '  ') + '\n</ul>',
     }
-    path = ROOT / 'index.html'
+    path = ROOT / ('zh.html' if zh else 'index.html')
     html = path.read_text(encoding='utf8')
     for name, content in sections.items():
         start = html.index(f'<!-- begin {name} -->') + len(f'<!-- begin {name} -->')
@@ -150,3 +176,4 @@ def build():
 
 if __name__ == '__main__':
     build()
+    build(zh=True)
