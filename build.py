@@ -67,6 +67,7 @@ def article(p, zh):
                          ('code','Code'), ('project','Project')]:
         if p.get(field):
             resources.append(link(p[field], labels.get(label, label)))
+    resource_links = f"\n      {' '.join(resources)}" if resources else ''
     authors = ', '.join(names)
     if zh:
         authors = '、'.join(names[:3]) + (' 等' if len(names) > 3 else '')
@@ -76,8 +77,7 @@ def article(p, zh):
   <div>
     <h3>{esc(p['title'])}</h3>
     <p>{authors}{status}</p>
-    <div class="resources">
-      {' '.join(resources)}
+    <div class="resources">{resource_links}
       <button hidden type="button" class="bib" data-bib="{esc(bibtex(p)).replace(chr(10), '&#10;')}">BibTeX</button>
     </div>
   </div>

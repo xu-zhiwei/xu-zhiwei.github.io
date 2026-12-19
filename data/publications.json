@@ -23,6 +23,24 @@
     "code": "https://github.com/xu-zhiwei/trustjev"
   },
   {
+    "title": "Attest: Semantic Code Clone Detection from Functional Behavioral Evidence",
+    "venue": "ICSE",
+    "year": 2027,
+    "publication": "International Conference on Software Engineering",
+    "authors": [
+      "Tian Qiu",
+      "Zhiwei Xu",
+      "Jiabao Gao",
+      "Xiaolin Peng",
+      "Xuyang Liu",
+      "Weixian Deng",
+      "Hai Wan",
+      "Xibin Zhao"
+    ],
+    "accepted": true,
+    "news": -1
+  },
+  {
     "title": "Tumbler: Long-term Practical Provenance-based Intrusion Detection System via Hybrid Ensemble Learning",
     "venue": "TDSC",
     "year": 2026,
