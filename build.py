@@ -39,7 +39,6 @@ def bibtex(p):
         'year': p['year'],
         'doi': p.get('doi'),
         'url': p.get('preprint') or p.get('poster'),
-        'note': 'Accepted' if p.get('accepted') else None,
     }
     key = p['title'].split(':')[0].lower() + str(p['year'])
     body = ',\n'.join(f'  {k} = {{{v}}}' for k, v in fields.items() if v)
