@@ -154,13 +154,7 @@ def build(zh=False):
 
     papers = read('publications')
     awards = [award_row(i, *map(translate, row), zh=zh) for i, row in enumerate(read('awards'))]
-    projects = read('projects')
-    if zh:
-        projects = [row.get('zh', row) for row in projects]
-    separator = '，' if zh else ', '
     sections = {
-        'projects': '\n'.join(f'<p><strong>{esc(row["title"])}</strong>{separator}{esc(row["funding"])}</p>'
-                              for row in projects),
         'news': news(papers, zh),
         'publications': fold([article(p, zh) for p in papers], 4, zh),
         'education': entries('education', zh),
