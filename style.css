@@ -162,13 +162,13 @@ li span:last-child { grid-column: -2; grid-row: 1; white-space: nowrap; }
   li > span:first-child { grid-column: 1 / -1; }
   li > span:last-child { grid-row: 2; grid-column: 1; }
   .honor-tip [role=tooltip] { left: -40px; right: auto; }
+  nav:lang(en) { display: grid; grid-template-columns: repeat(4, auto); text-align: center; }
+  nav:lang(en) a { padding: 6px 0; }
 }
 @media (max-width: 375px) {
   .links { font-size: 13px; }
   #news p { font-size: 14px; }
   header h2 { font-size: 19px; }
-  nav { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; }
-  nav a { padding: 6px 0; }
 }
 
 summary {

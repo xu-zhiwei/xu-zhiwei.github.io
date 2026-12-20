@@ -19,7 +19,7 @@ updateNav();
 for (const language of document.querySelectorAll('.language')) {
   language.addEventListener('click', () => {
     const section = document.querySelector('nav [aria-current]').hash;
-    language.hash = section === '#about' ? '' : section;
+    language.hash = section === links[0].hash ? '' : section;
     if (location.hash === '#contact' && window.innerHeight + window.scrollY >= document.body.scrollHeight) {
       language.hash = '#contact';
     }
